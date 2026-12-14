@@ -1,4 +1,4 @@
-# Bàn giao cho Claude trên RTX 5090 — đọc trước khi thực hiện
+# Bàn giao trên RTX 5090 — đọc trước khi thực hiện
 
 Bạn đang tiếp quản dự án `g1-robust-locomotion-lab` của tuanfptu. Làm việc trực tiếp trên nhánh
 `main`, theo yêu cầu người dùng chỉ giữ một nhánh. Mục tiêu: humanoid G1 chạy nhanh, giữ thăng

@@ -110,7 +110,7 @@ def main(output):
                 "tokens/SSH keys",
                 "all unsuccessful training runs",
             ],
-            "start_here": "docs/CLAUDE_5090_START_HERE.md",
+            "start_here": "docs/RTX5090_START_HERE.md",
         }
         (stage / "TRANSFER_MANIFEST.json").write_text(json.dumps(metadata, indent=2))
         files = sorted(p for p in stage.rglob("*") if p.is_file())
